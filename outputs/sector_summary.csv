@@ -1,0 +1,8 @@
+sector,companies,average_esg_score,average_topsis_score,average_carbon_intensity,average_controversy_risk
+Technology,2,81.5,0.842,102.5,2.5
+Healthcare,2,81.65,0.601,102.5,2.5
+Energy,2,81.9,0.593,125.0,3.0
+Financials,1,77.1,0.562,60.0,3.0
+Consumer Goods,2,71.75,0.451,225.0,4.0
+Transport,2,71.1,0.284,310.0,5.0
+Industrials,1,63.1,0.026,520.0,7.0

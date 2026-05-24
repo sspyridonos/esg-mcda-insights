@@ -1,0 +1,13 @@
+company,sector,environmental_score,social_score,governance_score,carbon_intensity,controversy_risk,revenue_growth,profit_margin
+Helios Renewables,Energy,91,82,88,70,2,0.14,0.19
+NorthGrid Utilities,Energy,74,76,80,180,4,0.07,0.13
+Aegean Foods,Consumer Goods,68,84,77,210,3,0.09,0.11
+BlueWave Shipping,Transport,61,69,72,460,6,0.05,0.08
+TerraBuild Materials,Industrials,58,63,70,520,7,0.04,0.09
+MedNova Health,Healthcare,79,88,83,95,2,0.11,0.16
+CivicBank Group,Financials,72,75,86,60,3,0.06,0.22
+Quantum Retail,Consumer Goods,65,71,69,240,5,0.13,0.10
+GreenChip Tech,Technology,86,80,81,85,2,0.18,0.24
+DataSphere Cloud,Technology,83,78,79,120,3,0.21,0.18
+UrbanRail Mobility,Transport,77,73,76,160,4,0.08,0.12
+BioPharma One,Healthcare,81,86,74,110,3,0.10,0.15

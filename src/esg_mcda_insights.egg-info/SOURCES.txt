@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/esg_mcda_insights/__init__.py
+src/esg_mcda_insights/cli.py
+src/esg_mcda_insights/config.py
+src/esg_mcda_insights/data_loader.py
+src/esg_mcda_insights/mcda.py
+src/esg_mcda_insights/reporting.py
+src/esg_mcda_insights/visualization.py
+src/esg_mcda_insights.egg-info/PKG-INFO
+src/esg_mcda_insights.egg-info/SOURCES.txt
+src/esg_mcda_insights.egg-info/dependency_links.txt
+src/esg_mcda_insights.egg-info/requires.txt
+src/esg_mcda_insights.egg-info/top_level.txt
+tests/test_mcda.py
